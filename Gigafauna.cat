@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="cad7-d4d0-5d87-de8b" name="Gigafauna" gameSystemId="sys-faa2-1e7e-e47d-94d8" gameSystemRevision="29" revision="3" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="cad7-d4d0-5d87-de8b" name="Gigafauna" gameSystemId="sys-faa2-1e7e-e47d-94d8" gameSystemRevision="29" revision="4" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedSelectionEntries>
     <selectionEntry type="unit" import="true" name="Giant Sabardizelt" hidden="false" id="8772-9842-a42b-36b5">
       <costs>
@@ -82,6 +82,7 @@
         <infoLink name="Breath Weapon (Energy) - High Power" id="3855-290b-5985-c31b" hidden="false" type="profile" targetId="fb7f-e47a-258a-8a31"/>
         <infoLink name="Claws - Standard" id="c17c-9955-822c-b618" hidden="false" type="profile" targetId="136c-938d-33bd-d840"/>
         <infoLink name="Claws - High Power" id="36a5-3dd3-7cc0-2e0d" hidden="false" type="profile" targetId="f230-de43-d801-5985"/>
+        <infoLink name="Fast Claim" id="8390-fb17-6e95-6e81" hidden="false" type="profile" targetId="18fd-0b48-64e6-0958"/>
         <infoLink name="Power to Shields!" id="ba8d-b3bb-42da-4d21" hidden="false" type="rule" targetId="764f-3162-b336-9a0e"/>
         <infoLink name="Digging In" id="27a2-e3fa-4ef3-7e0a" hidden="false" type="rule" targetId="45e6-47d4-678f-3192"/>
         <infoLink name="Multiattack" id="1d8e-3099-795f-bdc6" hidden="false" type="rule" targetId="39a3-54fd-c4cf-4c71"/>
@@ -93,7 +94,7 @@
         <constraint type="max" value="4" field="selections" scope="roster" shared="true" id="9287-ef2f-55e8-1a02" includeChildSelections="true"/>
       </constraints>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Two-Headed Land Dragon" hidden="false" id="c645-5c3b-5890-4888">
+    <selectionEntry type="unit" import="true" name="Two-Headed Bog Dragon" hidden="false" id="c645-5c3b-5890-4888">
       <costs>
         <cost name="Cost" typeId="43fa-d16d-76dd-49fc" value="14"/>
         <cost name="Energy" typeId="cd96-6462-1dd8-6a53" value="5"/>
@@ -103,7 +104,7 @@
         <categoryLink targetId="f309-e3c4-1038-297c" id="0835-3fae-008c-2b53" primary="false" name="Fighter"/>
       </categoryLinks>
       <infoLinks>
-        <infoLink name="Two-Headed Land Dragon" id="df28-12e4-9583-4728" hidden="false" type="profile" targetId="3e44-41f9-5480-e378"/>
+        <infoLink name="Two-Headed Bog Dragon" id="df28-12e4-9583-4728" hidden="false" type="profile" targetId="3e44-41f9-5480-e378"/>
         <infoLink name="Breath Weapon (Ice) - Standard" id="75c5-a301-aefb-3d59" hidden="false" type="profile" targetId="99c6-574b-087f-3dc5"/>
         <infoLink name="Breath Weapon (Ice) - High Power" id="4c8e-9d33-5c19-598e" hidden="false" type="profile" targetId="c398-f07e-282a-b22e"/>
         <infoLink name="Breath Weapon (Fire) - Standard" id="7388-dc4e-e513-7810" hidden="false" type="profile" targetId="90fe-f971-2839-caf0"/>
@@ -251,7 +252,7 @@
         <characteristic name="Move" typeId="04b4-5fa7-c5cf-b5e2">3 (3”-9”)</characteristic>
       </characteristics>
     </profile>
-    <profile name="Two-Headed Land Dragon" typeId="a347-e620-83ec-5474" typeName="Fighter" hidden="false" id="3e44-41f9-5480-e378">
+    <profile name="Two-Headed Bog Dragon" typeId="a347-e620-83ec-5474" typeName="Fighter" hidden="false" id="3e44-41f9-5480-e378">
       <characteristics>
         <characteristic name="Base Size" typeId="6cef-af56-9c4e-a864">60mm</characteristic>
         <characteristic name="HP" typeId="f257-8c1b-5311-7a09">21</characteristic>
@@ -333,7 +334,7 @@
         <categoryLink targetId="f309-e3c4-1038-297c" id="d2d6-6a0c-d9d3-5110" primary="false" name="Fighter"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Two-Headed Land Dragon" hidden="false" id="11a1-f08c-6d74-56d2" targetId="c645-5c3b-5890-4888" type="selectionEntry">
+    <entryLink import="true" name="Two-Headed Bog Dragon" hidden="false" id="11a1-f08c-6d74-56d2" targetId="c645-5c3b-5890-4888" type="selectionEntry">
       <categoryLinks>
         <categoryLink targetId="cb2a-dcde-daa4-844d" id="ed36-2469-a4ae-ffd4" primary="true" name="Non-Infantry"/>
         <categoryLink targetId="f309-e3c4-1038-297c" id="313e-4fcf-1ece-97bf" primary="false" name="Fighter"/>
