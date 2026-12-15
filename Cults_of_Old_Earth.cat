@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="3d49-5d5b-c269-91fb" name="Cults of Old Earth" gameSystemId="sys-faa2-1e7e-e47d-94d8" gameSystemRevision="6" revision="16" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="3d49-5d5b-c269-91fb" name="Cults of Old Earth" gameSystemId="sys-faa2-1e7e-e47d-94d8" gameSystemRevision="6" revision="17" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedSelectionEntries>
     <selectionEntry type="unit" import="true" name="Light Warsuit" hidden="false" id="5bc9-d808-1cc3-ed1e">
       <costs>
@@ -57,6 +57,7 @@
         <infoLink name="Repair X" id="4e8b-af61-2d0c-953a" hidden="false" type="rule" targetId="a4e7-28ff-6f50-7be6"/>
         <infoLink name="Power to Shields!" id="53ca-73d8-3644-74c3" hidden="false" type="rule" targetId="764f-3162-b336-9a0e"/>
         <infoLink name="Digging In" id="d8eb-4c8b-74b3-ecb1" hidden="false" type="rule" targetId="45e6-47d4-678f-3192"/>
+        <infoLink name="Stealthy" id="a4a9-785d-7641-94c9" hidden="false" type="profile" targetId="84b7-c604-53f4-0598"/>
         <infoLink name="Energetic" id="c603-08f5-57b1-df9d" hidden="false" type="profile" targetId="e309-c5ee-965a-6d04"/>
         <infoLink name="Multiattack" id="524e-2612-27ec-34ae" hidden="false" type="rule" targetId="39a3-54fd-c4cf-4c71"/>
         <infoLink name="Charge X" id="2a50-f3de-1dd4-bb9b" hidden="false" type="rule" targetId="10aa-e86a-9c06-6a42"/>
@@ -93,7 +94,7 @@
         <constraint type="max" value="4" field="selections" scope="roster" shared="true" id="b977-6f10-f688-4f2e" includeChildSelections="true"/>
       </constraints>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Light-Armoured Transport" hidden="false" id="e647-80e1-2abb-2587">
+    <selectionEntry type="unit" import="true" name="Light-Armored Transport" hidden="false" id="e647-80e1-2abb-2587">
       <costs>
         <cost name="Cost" typeId="43fa-d16d-76dd-49fc" value="7"/>
         <cost name="Energy" typeId="cd96-6462-1dd8-6a53" value="5"/>
@@ -103,7 +104,7 @@
         <categoryLink targetId="f309-e3c4-1038-297c" id="ad26-ce36-e7c8-dc66" primary="false" name="Fighter"/>
       </categoryLinks>
       <infoLinks>
-        <infoLink name="Light-Armoured Transport" id="fba8-d353-2221-38bf" hidden="false" type="profile" targetId="eb1c-883f-095a-5107"/>
+        <infoLink name="Light-Armored Transport" id="fba8-d353-2221-38bf" hidden="false" type="profile" targetId="eb1c-883f-095a-5107"/>
         <infoLink name="Light Machine Gun - Standard" id="7547-42e6-8cee-0b00" hidden="false" type="profile" targetId="f8da-59ab-9150-4d31"/>
         <infoLink name="Light Machine Gun - High Power" id="7e1a-fbf6-68b8-fc8e" hidden="false" type="profile" targetId="e323-b954-1c3d-8cb4"/>
         <infoLink name="Battering Ram" id="edd2-1fdc-3a40-62dc" hidden="false" type="profile" targetId="e96a-19ac-f52e-0c73"/>
@@ -121,7 +122,7 @@
         <constraint type="max" value="4" field="selections" scope="roster" shared="true" id="51f1-a7e7-8736-d6aa" includeChildSelections="true"/>
       </constraints>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Xenotech Berserker" hidden="false" id="b429-e8c7-80cb-1caa">
+    <selectionEntry type="unit" import="true" name="Xenotaur Berserker" hidden="false" id="b429-e8c7-80cb-1caa">
       <costs>
         <cost name="Cost" typeId="43fa-d16d-76dd-49fc" value="18"/>
         <cost name="Energy" typeId="cd96-6462-1dd8-6a53" value="8"/>
@@ -143,7 +144,7 @@
         <infoLink name="Rage Driven" id="25fa-159f-8b71-d719" hidden="false" type="profile" targetId="bd1a-c1b9-f52d-dae5"/>
         <infoLink name="Conspicuous" id="a8de-9193-3ca5-0476" hidden="false" type="profile" targetId="86c4-f3c3-7d5c-1637"/>
         <infoLink name="Spite Capacitors" id="38e4-0f67-9bd8-0dbc" hidden="false" type="profile" targetId="94fc-44db-7a2f-8b87"/>
-        <infoLink name="Xenotech Berserker" id="a698-ba00-c7c4-7147" hidden="false" type="profile" targetId="52c8-a68f-b228-51f2"/>
+        <infoLink name="Xenotaur Berserker" id="a698-ba00-c7c4-7147" hidden="false" type="profile" targetId="52c8-a68f-b228-51f2"/>
         <infoLink name="Limit 2" id="54a1-7567-6794-d238" hidden="false" type="rule" targetId="6b01-e6de-5a72-80a1"/>
         <infoLink name="Power to Shields!" id="7b9a-6406-cc57-8fe6" hidden="false" type="rule" targetId="764f-3162-b336-9a0e"/>
         <infoLink name="Digging In" id="f528-150c-e43a-3729" hidden="false" type="rule" targetId="45e6-47d4-678f-3192"/>
@@ -280,16 +281,16 @@
     </profile>
     <profile name="Heavy Cruiser" typeId="a347-e620-83ec-5474" typeName="Fighter" hidden="false" id="d82f-9867-17fa-573d">
       <characteristics>
-        <characteristic name="Base Size" typeId="6cef-af56-9c4e-a864">75mmx42mm</characteristic>
+        <characteristic name="Base Size" typeId="6cef-af56-9c4e-a864">90mmx52mm</characteristic>
         <characteristic name="HP" typeId="f257-8c1b-5311-7a09">22</characteristic>
         <characteristic name="EP" typeId="1a52-8b4d-5659-2724">5</characteristic>
         <characteristic name="Defense Rank" typeId="f034-bd70-8978-9bef">3+</characteristic>
         <characteristic name="Evasion" typeId="3c24-d874-15d8-df30">0</characteristic>
         <characteristic name="Speed" typeId="f61c-2154-0e40-daf2">3”</characteristic>
-        <characteristic name="Move" typeId="04b4-5fa7-c5cf-b5e2">3 (3”-9”)</characteristic>
+        <characteristic name="Move" typeId="04b4-5fa7-c5cf-b5e2">4 (3”-12”)</characteristic>
       </characteristics>
     </profile>
-    <profile name="Light-Armoured Transport" typeId="a347-e620-83ec-5474" typeName="Fighter" hidden="false" id="eb1c-883f-095a-5107">
+    <profile name="Light-Armored Transport" typeId="a347-e620-83ec-5474" typeName="Fighter" hidden="false" id="eb1c-883f-095a-5107">
       <characteristics>
         <characteristic name="Base Size" typeId="6cef-af56-9c4e-a864">60mmx30mm</characteristic>
         <characteristic name="HP" typeId="f257-8c1b-5311-7a09">15</characteristic>
@@ -300,7 +301,7 @@
         <characteristic name="Move" typeId="04b4-5fa7-c5cf-b5e2">2 (5”-10”)</characteristic>
       </characteristics>
     </profile>
-    <profile name="Xenotech Berserker" typeId="a347-e620-83ec-5474" typeName="Fighter" hidden="false" id="52c8-a68f-b228-51f2">
+    <profile name="Xenotaur Berserker" typeId="a347-e620-83ec-5474" typeName="Fighter" hidden="false" id="52c8-a68f-b228-51f2">
       <characteristics>
         <characteristic name="Base Size" typeId="6cef-af56-9c4e-a864">50mm</characteristic>
         <characteristic name="HP" typeId="f257-8c1b-5311-7a09">16</characteristic>
@@ -313,7 +314,7 @@
     </profile>
     <profile name="Zapp Truck" typeId="a347-e620-83ec-5474" typeName="Fighter" hidden="false" id="a232-be1b-7f07-7bc0">
       <characteristics>
-        <characteristic name="Base Size" typeId="6cef-af56-9c4e-a864">60mmx30mm</characteristic>
+        <characteristic name="Base Size" typeId="6cef-af56-9c4e-a864">75mmx42mm</characteristic>
         <characteristic name="HP" typeId="f257-8c1b-5311-7a09">12</characteristic>
         <characteristic name="EP" typeId="1a52-8b4d-5659-2724">5</characteristic>
         <characteristic name="Defense Rank" typeId="f034-bd70-8978-9bef">7+</characteristic>
@@ -324,7 +325,7 @@
     </profile>
     <profile name="Old Earth Militia" typeId="a347-e620-83ec-5474" typeName="Fighter" hidden="false" id="9cf0-64a1-0f83-6ab6">
       <characteristics>
-        <characteristic name="Base Size" typeId="6cef-af56-9c4e-a864">28mm x5</characteristic>
+        <characteristic name="Base Size" typeId="6cef-af56-9c4e-a864">25mm x5</characteristic>
         <characteristic name="HP" typeId="f257-8c1b-5311-7a09">2 x5 (10)</characteristic>
         <characteristic name="EP" typeId="1a52-8b4d-5659-2724">6 [I]</characteristic>
         <characteristic name="Defense Rank" typeId="f034-bd70-8978-9bef">8+</characteristic>
@@ -372,7 +373,7 @@
     </profile>
     <profile name="Spite Capacitors" typeId="fab4-73e7-0aea-16c7" typeName="Ability" hidden="false" id="94fc-44db-7a2f-8b87">
       <characteristics>
-        <characteristic name="Description" typeId="3fef-df7c-7ca9-43cf">When this Fighter takes damage from a ranged attack, before rolling saves, you may choose to convert up to 4 of that damage to deadly damage (roll this many fewer saves). The attacking Fighter takes an amount of damage equal to the deadly damage taken this way. (They may save against this at Pierce 1). If this Fighter is destroyed by deadly damage taken this way, also deal 1 Deadly Damage to the attacking Fighter. You may not use both this ability and “Power to Shields!” for the same attack.</characteristic>
+        <characteristic name="Description" typeId="3fef-df7c-7ca9-43cf">When this Fighter takes damage from a ranged attack, before rolling saves, you may choose to convert up to 4 of that damage to deadly damage (roll this many fewer saves). The attacking Fighter takes an amount of damage with Pierce 1, equal to the deadly damage taken this way. If this Fighter is destroyed by deadly damage taken this way, also deal 1 Deadly Damage to the attacking Fighter. You may not use both this ability and “Power to Shields!” for the same attack.</characteristic>
       </characteristics>
     </profile>
   </sharedProfiles>
@@ -395,7 +396,7 @@
         <categoryLink targetId="f309-e3c4-1038-297c" id="c523-9316-0cb2-e7d7" primary="false" name="Fighter"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Light-Armoured Transport" hidden="false" id="c7f9-508f-392e-8d97" targetId="e647-80e1-2abb-2587" type="selectionEntry">
+    <entryLink import="true" name="Light-Armored Transport" hidden="false" id="c7f9-508f-392e-8d97" targetId="e647-80e1-2abb-2587" type="selectionEntry">
       <categoryLinks>
         <categoryLink targetId="cb2a-dcde-daa4-844d" id="6994-cbf8-5870-03ad" primary="true" name="Non-Infantry"/>
         <categoryLink targetId="f309-e3c4-1038-297c" id="4e48-e42c-b7dd-dd8a" primary="false" name="Fighter"/>
@@ -419,7 +420,7 @@
         <categoryLink targetId="f309-e3c4-1038-297c" id="caaa-4957-e6fc-7119" primary="false" name="Fighter"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Xenotech Berserker" hidden="false" id="793c-29ee-1ae5-95a8" targetId="b429-e8c7-80cb-1caa" type="selectionEntry">
+    <entryLink import="true" name="Xenotaur Berserker" hidden="false" id="793c-29ee-1ae5-95a8" targetId="b429-e8c7-80cb-1caa" type="selectionEntry">
       <categoryLinks>
         <categoryLink targetId="cb2a-dcde-daa4-844d" id="468b-bf64-d684-aad3" primary="true" name="Non-Infantry"/>
         <categoryLink targetId="f309-e3c4-1038-297c" id="2ef0-34d9-4549-8afc" primary="false" name="Fighter"/>
@@ -433,7 +434,7 @@
     </entryLink>
   </entryLinks>
   <rules>
-    <rule name="Base PEP" id="04de-a14e-e7c3-7d68" hidden="false">
+    <rule name="Mysticism" id="04de-a14e-e7c3-7d68" hidden="false">
       <description>Cults of Old Earth have a base PEP of 13 instead of 10.</description>
     </rule>
     <rule name="Restorative Spells" id="e2f9-a006-f9ea-7d79" hidden="false">
@@ -441,7 +442,7 @@
     </rule>
     <rule name="Spite Capacitors" id="6f71-e18a-5e8a-984e" hidden="false">
       <description>All non-infantry Fighters have the following ability:
-Spite Capacitors: When this Fighter takes damage from a ranged attack, before rolling saves, you may choose to convert up to 4 of that damage to deadly damage (roll this many fewer saves). The attacking Fighter takes an amount of damage equal to the deadly damage taken this way. (They may save against this at Pierce 1). If this Fighter is destroyed by deadly damage taken this way, also deal 1 Deadly Damage to the attacking Fighter. You may not use both this ability and “Power to Shields!” for the same attack.</description>
+Spite Capacitors: When this Fighter takes damage from a ranged attack, before rolling saves, you may choose to convert up to 4 of that damage to deadly damage (roll this many fewer saves). The attacking Fighter takes an amount of damage with Pierce 1, equal to the deadly damage taken this way. If this Fighter is destroyed by deadly damage taken this way, also deal 1 Deadly Damage to the attacking Fighter. You may not use both this ability and “Power to Shields!” for the same attack.</description>
     </rule>
   </rules>
 </catalogue>

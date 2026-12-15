@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="c5cd-832b-b5f4-8c23" name="Intergalactic Federation of Earth Nations" gameSystemId="sys-faa2-1e7e-e47d-94d8" gameSystemRevision="2" revision="19" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="c5cd-832b-b5f4-8c23" name="Intergalactic Federation of Earth Nations" gameSystemId="sys-faa2-1e7e-e47d-94d8" gameSystemRevision="2" revision="20" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedSelectionEntries>
     <selectionEntry type="unit" import="true" name="Mid-Size Walker" hidden="false" id="aac6-5242-de76-7da6">
       <infoLinks>
         <infoLink name="Mid-Size Walker" id="12cc-44c3-6756-2f69" hidden="false" type="profile" targetId="7d14-15ec-0d1e-1204"/>
         <infoLink name="Light Machine Gun - Standard" id="4df6-9a3a-2363-9bdc" hidden="false" type="profile" targetId="f8da-59ab-9150-4d31"/>
         <infoLink name="Light Machine Gun - High Power" id="25db-964b-8202-0ae7" hidden="false" type="profile" targetId="e323-b954-1c3d-8cb4"/>
-        <infoLink name="Pulse Rifle - Standard" id="4e06-0a68-f70f-7576" hidden="false" type="profile" targetId="eabc-8367-fd91-0f04"/>
-        <infoLink name="Pulse Rifle - High Power" id="e0f1-e6e1-f5ca-5082" hidden="false" type="profile" targetId="f643-6ef8-0a97-8204"/>
+        <infoLink name="Burst Rifle - Standard" id="4e06-0a68-f70f-7576" hidden="false" type="profile" targetId="eabc-8367-fd91-0f04"/>
+        <infoLink name="Burst Rifle - High Power" id="e0f1-e6e1-f5ca-5082" hidden="false" type="profile" targetId="f643-6ef8-0a97-8204"/>
         <infoLink name="Energy Cutters - Standard" id="7d3c-d7f2-3974-6f15" hidden="false" type="profile" targetId="48ba-f96f-23ef-1a44"/>
         <infoLink name="Energy Cutters - High Power" id="1f08-958d-c0bc-76eb" hidden="false" type="profile" targetId="19c1-5d52-90e5-0e0e"/>
         <infoLink name="Walker Stomps" id="4bca-6637-e810-89e1" hidden="false" type="profile" targetId="b5a2-5479-4c7a-890b"/>
@@ -43,7 +43,7 @@
       </categoryLinks>
       <infoLinks>
         <infoLink name="Light Walker" id="3031-09ca-daa3-d0bf" hidden="false" type="profile" targetId="860d-9e34-6cc1-93cd"/>
-        <infoLink name="Long-Range Pulse Rifle" id="7b50-d17e-a07a-b86d" hidden="false" type="profile" targetId="d246-4ff8-7370-f05c"/>
+        <infoLink name="Long-Range Burst Rifle" id="7b50-d17e-a07a-b86d" hidden="false" type="profile" targetId="d246-4ff8-7370-f05c"/>
         <infoLink name="Light-Walker Stomps" id="aa9e-7ec4-c3c2-3c13" hidden="false" type="profile" targetId="e245-367c-d472-7ef1"/>
         <infoLink name="Evasive Maneuvers" id="671c-4e81-e83b-4616" hidden="false" type="profile" targetId="2794-fc87-6ba5-2f3e"/>
         <infoLink name="Power to Shields!" id="fe21-2c39-1f61-6985" hidden="false" type="rule" targetId="764f-3162-b336-9a0e"/>
@@ -68,8 +68,8 @@
     <selectionEntry type="unit" import="true" name="Heavy Walker" hidden="false" id="2eb7-ad92-8d6e-0527">
       <infoLinks>
         <infoLink name="Heavy Walker" id="756b-284e-06ad-b600" hidden="false" type="profile" targetId="e134-7ea3-d77d-7e7d"/>
-        <infoLink name="Heavy Pulse Rifle - Standard" id="ada5-4df8-9524-c79c" hidden="false" type="profile" targetId="3acc-6af6-ef6d-7ec9"/>
-        <infoLink name="Heavy Pulse Rifle - High Power" id="e2fd-c12d-badb-feea" hidden="false" type="profile" targetId="f4d0-1f63-557e-a1d5"/>
+        <infoLink name="Heavy Burst Rifle - Standard" id="ada5-4df8-9524-c79c" hidden="false" type="profile" targetId="3acc-6af6-ef6d-7ec9"/>
+        <infoLink name="Heavy Burst Rifle - High Power" id="e2fd-c12d-badb-feea" hidden="false" type="profile" targetId="f4d0-1f63-557e-a1d5"/>
         <infoLink name="Heavy Machine Gun - Standard" id="3bb1-2969-6844-c374" hidden="false" type="profile" targetId="6c3e-9a79-e437-c70f"/>
         <infoLink name="Heavy Machine Gun - High Power" id="0bec-5f8a-a672-4fc9" hidden="false" type="profile" targetId="1dfa-0323-76a1-7399"/>
         <infoLink name="Energy Bayonette" id="e2dd-d713-7dc3-d7c3" hidden="false" type="profile" targetId="cbf1-3f35-23c2-05ed"/>
@@ -96,8 +96,8 @@
     <selectionEntry type="unit" import="true" name="Destructor-Class Walker" hidden="false" id="d38c-72c0-296a-97a2">
       <infoLinks>
         <infoLink name="Destructor-Class Walker" id="622e-f2dc-08b7-13f4" hidden="false" type="profile" targetId="cd0a-d30e-676c-e80b"/>
-        <infoLink name="Pulse Destructor - Standard" id="77d3-73b3-d285-5d07" hidden="false" type="profile" targetId="0de1-b42f-f430-615e"/>
-        <infoLink name="Pulse Destructor - High Power" id="fd0e-8675-43f4-e40d" hidden="false" type="profile" targetId="f91c-a925-9961-6eec"/>
+        <infoLink name="Burst Destructor - Standard" id="77d3-73b3-d285-5d07" hidden="false" type="profile" targetId="0de1-b42f-f430-615e"/>
+        <infoLink name="Burst Destructor - High Power" id="fd0e-8675-43f4-e40d" hidden="false" type="profile" targetId="f91c-a925-9961-6eec"/>
         <infoLink name="Heavy Machine Gun - Standard" id="5172-9b0a-fe5c-5364" hidden="false" type="profile" targetId="6c3e-9a79-e437-c70f"/>
         <infoLink name="Heavy Machine Gun - High Power" id="ef83-6c0b-5c6d-50f1" hidden="false" type="profile" targetId="1dfa-0323-76a1-7399"/>
         <infoLink name="Energy Bayonette" id="a899-d467-2e1b-2fa8" hidden="false" type="profile" targetId="cbf1-3f35-23c2-05ed"/>
@@ -159,8 +159,8 @@
         <infoLink name="The Behemoth" id="73b7-a70e-ecdb-15a5" hidden="false" type="profile" targetId="dc57-0a8a-07a6-c639"/>
         <infoLink name="Gatling Cannon - Standard" id="3524-8b44-4937-6d88" hidden="false" type="profile" targetId="b9ec-d7df-c7cb-acac"/>
         <infoLink name="Gatling Cannon - High Power" id="593b-0ada-6468-2cc4" hidden="false" type="profile" targetId="c666-0197-1cbe-476c"/>
-        <infoLink name="Mega Pulse Rifle - Standard" id="0673-59d0-f86a-aa52" hidden="false" type="profile" targetId="db34-c9c0-843a-5b94"/>
-        <infoLink name="Mega Pulse Rifle - High Power" id="cf7b-2593-2921-b9bb" hidden="false" type="profile" targetId="a0c3-6c61-69e8-8725"/>
+        <infoLink name="Mega Burst Rifle - Standard" id="0673-59d0-f86a-aa52" hidden="false" type="profile" targetId="db34-c9c0-843a-5b94"/>
+        <infoLink name="Mega Burst Rifle - High Power" id="cf7b-2593-2921-b9bb" hidden="false" type="profile" targetId="a0c3-6c61-69e8-8725"/>
         <infoLink name="Scattershot" id="ef23-7343-022e-8332" hidden="false" type="profile" targetId="c9df-1fe4-6aba-657b"/>
         <infoLink name="Crushing Stomps" id="d467-b24f-95ad-3e83" hidden="false" type="profile" targetId="e0c4-f964-6e0c-f45a"/>
         <infoLink name="Repair 1" id="e5c1-01e4-fadd-3546" hidden="false" type="profile" targetId="b023-34b5-1af2-780a"/>
@@ -307,7 +307,7 @@
     </profile>
     <profile name="Speeder" typeId="a347-e620-83ec-5474" typeName="Fighter" hidden="false" id="9dac-37b7-140d-3f69">
       <characteristics>
-        <characteristic name="Base Size" typeId="6cef-af56-9c4e-a864">30x60mm</characteristic>
+        <characteristic name="Base Size" typeId="6cef-af56-9c4e-a864">60mmx30mm</characteristic>
         <characteristic name="HP" typeId="f257-8c1b-5311-7a09">13</characteristic>
         <characteristic name="EP" typeId="1a52-8b4d-5659-2724">5</characteristic>
         <characteristic name="Defense Rank" typeId="f034-bd70-8978-9bef">7+</characteristic>

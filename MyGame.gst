@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<gameSystem id="sys-faa2-1e7e-e47d-94d8" name="MyGame" battleScribeVersion="2.03" revision="29" type="gameSystem" xmlns="http://www.battlescribe.net/schema/gameSystemSchema">
+<gameSystem id="sys-faa2-1e7e-e47d-94d8" name="MyGame" battleScribeVersion="2.03" revision="30" type="gameSystem" xmlns="http://www.battlescribe.net/schema/gameSystemSchema">
   <categoryEntries>
     <categoryEntry name="Infantry" id="default-category"/>
     <categoryEntry name="Non-Infantry" id="cb2a-dcde-daa4-844d" hidden="false"/>
@@ -102,7 +102,7 @@
     </profileType>
   </profileTypes>
   <sharedProfiles>
-    <profile name="Pulse Rifle - Standard" typeId="9fc8-80c1-4272-da85" typeName="Ranged Attack" hidden="false" id="eabc-8367-fd91-0f04">
+    <profile name="Burst Rifle - Standard" typeId="9fc8-80c1-4272-da85" typeName="Ranged Attack" hidden="false" id="eabc-8367-fd91-0f04">
       <comment>formula: E+1</comment>
       <characteristics>
         <characteristic name="Range" typeId="a6ad-e685-b5e1-e934">10&quot;</characteristic>
@@ -114,7 +114,7 @@
         <characteristic name="Special" typeId="5230-acd0-bcf8-76a8"/>
       </characteristics>
     </profile>
-    <profile name="Pulse Rifle - High Power" typeId="9fc8-80c1-4272-da85" typeName="Ranged Attack" hidden="false" id="f643-6ef8-0a97-8204">
+    <profile name="Burst Rifle - High Power" typeId="9fc8-80c1-4272-da85" typeName="Ranged Attack" hidden="false" id="f643-6ef8-0a97-8204">
       <comment>formula: E+1</comment>
       <characteristics>
         <characteristic name="Range" typeId="a6ad-e685-b5e1-e934">10&quot;</characteristic>
@@ -215,12 +215,12 @@
       </characteristics>
     </profile>
     <profile name="Energy Bayonette" typeId="005e-4072-0313-44dc" typeName="Melee Attack" hidden="false" id="cbf1-3f35-23c2-05ed">
-      <comment>formula: E+2</comment>
+      <comment>formula: E+1</comment>
       <characteristics>
         <characteristic name="Attack Rank" typeId="c0ba-231e-83aa-bc25">2+</characteristic>
-        <characteristic name="Shots" typeId="3f1c-f37d-da24-5cb5">4</characteristic>
-        <characteristic name="Pierce" typeId="c64b-0aa6-2366-9f01">3</characteristic>
-        <characteristic name="Damage" typeId="0238-6a5f-b1d1-aeee">2</characteristic>
+        <characteristic name="Shots" typeId="3f1c-f37d-da24-5cb5">3</characteristic>
+        <characteristic name="Pierce" typeId="c64b-0aa6-2366-9f01">2</characteristic>
+        <characteristic name="Damage" typeId="0238-6a5f-b1d1-aeee">3</characteristic>
         <characteristic name="Keywords" typeId="d907-aec7-3314-db1c">Multiattack, Charge 0</characteristic>
         <characteristic name="Special" typeId="3f92-fbae-a46e-e814"/>
       </characteristics>
@@ -259,7 +259,7 @@
         <characteristic name="Special" typeId="3f92-fbae-a46e-e814"/>
       </characteristics>
     </profile>
-    <profile name="Long-Range Pulse Rifle" typeId="9fc8-80c1-4272-da85" typeName="Ranged Attack" hidden="false" id="d246-4ff8-7370-f05c">
+    <profile name="Long-Range Burst Rifle" typeId="9fc8-80c1-4272-da85" typeName="Ranged Attack" hidden="false" id="d246-4ff8-7370-f05c">
       <comment>formula: E+1</comment>
       <characteristics>
         <characteristic name="Range" typeId="a6ad-e685-b5e1-e934">18&quot;</characteristic>
@@ -271,7 +271,7 @@
         <characteristic name="Special" typeId="5230-acd0-bcf8-76a8"/>
       </characteristics>
     </profile>
-    <profile name="Pulse Destructor - Standard" typeId="9fc8-80c1-4272-da85" typeName="Ranged Attack" hidden="false" id="0de1-b42f-f430-615e">
+    <profile name="Burst Destructor - Standard" typeId="9fc8-80c1-4272-da85" typeName="Ranged Attack" hidden="false" id="0de1-b42f-f430-615e">
       <comment>formula: E+2</comment>
       <characteristics>
         <characteristic name="Range" typeId="a6ad-e685-b5e1-e934">12&quot;</characteristic>
@@ -279,11 +279,11 @@
         <characteristic name="Shots" typeId="9a69-7a7b-f4ef-2f54">5</characteristic>
         <characteristic name="Pierce" typeId="0bd9-2800-9c43-74f0">2</characteristic>
         <characteristic name="Damage" typeId="6d46-9a3d-b123-1b78">2</characteristic>
-        <characteristic name="Keywords" typeId="a96e-7ab8-ecf7-c540">Multiattack</characteristic>
+        <characteristic name="Keywords" typeId="a96e-7ab8-ecf7-c540"></characteristic>
         <characteristic name="Special" typeId="5230-acd0-bcf8-76a8"/>
       </characteristics>
     </profile>
-    <profile name="Pulse Destructor - High Power" typeId="9fc8-80c1-4272-da85" typeName="Ranged Attack" hidden="false" id="f91c-a925-9961-6eec">
+    <profile name="Burst Destructor - High Power" typeId="9fc8-80c1-4272-da85" typeName="Ranged Attack" hidden="false" id="f91c-a925-9961-6eec">
       <comment>formula: E+2</comment>
       <characteristics>
         <characteristic name="Range" typeId="a6ad-e685-b5e1-e934">12&quot;</characteristic>
@@ -291,7 +291,7 @@
         <characteristic name="Shots" typeId="9a69-7a7b-f4ef-2f54">7</characteristic>
         <characteristic name="Pierce" typeId="0bd9-2800-9c43-74f0">2</characteristic>
         <characteristic name="Damage" typeId="6d46-9a3d-b123-1b78">2</characteristic>
-        <characteristic name="Keywords" typeId="a96e-7ab8-ecf7-c540">Multiattack</characteristic>
+        <characteristic name="Keywords" typeId="a96e-7ab8-ecf7-c540"></characteristic>
         <characteristic name="Special" typeId="5230-acd0-bcf8-76a8"/>
       </characteristics>
     </profile>
@@ -319,7 +319,7 @@
         <characteristic name="Special" typeId="5230-acd0-bcf8-76a8"/>
       </characteristics>
     </profile>
-    <profile name="Heavy Pulse Rifle - Standard" typeId="9fc8-80c1-4272-da85" typeName="Ranged Attack" hidden="false" id="3acc-6af6-ef6d-7ec9">
+    <profile name="Heavy Burst Rifle - Standard" typeId="9fc8-80c1-4272-da85" typeName="Ranged Attack" hidden="false" id="3acc-6af6-ef6d-7ec9">
       <comment>formula: E+1</comment>
       <characteristics>
         <characteristic name="Range" typeId="a6ad-e685-b5e1-e934">10&quot;</characteristic>
@@ -331,7 +331,7 @@
         <characteristic name="Special" typeId="5230-acd0-bcf8-76a8"/>
       </characteristics>
     </profile>
-    <profile name="Heavy Pulse Rifle - High Power" typeId="9fc8-80c1-4272-da85" typeName="Ranged Attack" hidden="false" id="f4d0-1f63-557e-a1d5">
+    <profile name="Heavy Burst Rifle - High Power" typeId="9fc8-80c1-4272-da85" typeName="Ranged Attack" hidden="false" id="f4d0-1f63-557e-a1d5">
       <comment>formula: E+1</comment>
       <characteristics>
         <characteristic name="Range" typeId="a6ad-e685-b5e1-e934">10&quot;</characteristic>
@@ -346,7 +346,7 @@
     <profile name="Gatling Cannon - Standard" typeId="9fc8-80c1-4272-da85" typeName="Ranged Attack" hidden="false" id="b9ec-d7df-c7cb-acac">
       <comment>formula: Round(2.09E)</comment>
       <characteristics>
-        <characteristic name="Range" typeId="a6ad-e685-b5e1-e934">14&quot;</characteristic>
+        <characteristic name="Range" typeId="a6ad-e685-b5e1-e934">12&quot;</characteristic>
         <characteristic name="Attack Rank" typeId="808e-dd98-786f-dd91">4+</characteristic>
         <characteristic name="Shots" typeId="9a69-7a7b-f4ef-2f54">10</characteristic>
         <characteristic name="Pierce" typeId="0bd9-2800-9c43-74f0">1</characteristic>
@@ -358,7 +358,7 @@
     <profile name="Gatling Cannon - High Power" typeId="9fc8-80c1-4272-da85" typeName="Ranged Attack" hidden="false" id="c666-0197-1cbe-476c">
       <comment>formula: Round(2.09E)</comment>
       <characteristics>
-        <characteristic name="Range" typeId="a6ad-e685-b5e1-e934">14&quot;</characteristic>
+        <characteristic name="Range" typeId="a6ad-e685-b5e1-e934">12&quot;</characteristic>
         <characteristic name="Attack Rank" typeId="808e-dd98-786f-dd91">4+</characteristic>
         <characteristic name="Shots" typeId="9a69-7a7b-f4ef-2f54">15</characteristic>
         <characteristic name="Pierce" typeId="0bd9-2800-9c43-74f0">1</characteristic>
@@ -367,7 +367,7 @@
         <characteristic name="Special" typeId="5230-acd0-bcf8-76a8"/>
       </characteristics>
     </profile>
-    <profile name="Mega Pulse Rifle - Standard" typeId="9fc8-80c1-4272-da85" typeName="Ranged Attack" hidden="false" id="db34-c9c0-843a-5b94">
+    <profile name="Mega Burst Rifle - Standard" typeId="9fc8-80c1-4272-da85" typeName="Ranged Attack" hidden="false" id="db34-c9c0-843a-5b94">
       <comment>formula: E+1</comment>
       <characteristics>
         <characteristic name="Range" typeId="a6ad-e685-b5e1-e934">10&quot;</characteristic>
@@ -379,7 +379,7 @@
         <characteristic name="Special" typeId="5230-acd0-bcf8-76a8"/>
       </characteristics>
     </profile>
-    <profile name="Mega Pulse Rifle - High Power" typeId="9fc8-80c1-4272-da85" typeName="Ranged Attack" hidden="false" id="a0c3-6c61-69e8-8725">
+    <profile name="Mega Burst Rifle - High Power" typeId="9fc8-80c1-4272-da85" typeName="Ranged Attack" hidden="false" id="a0c3-6c61-69e8-8725">
       <comment>formula: E+1</comment>
       <characteristics>
         <characteristic name="Range" typeId="a6ad-e685-b5e1-e934">10&quot;</characteristic>
@@ -670,6 +670,11 @@
         <characteristic name="Description" typeId="3fef-df7c-7ca9-43cf">The transport&apos;s maximum capacity is 9 models.</characteristic>
       </characteristics>
     </profile>
+    <profile name="Transport 2" typeId="fab4-73e7-0aea-16c7" typeName="Ability" hidden="false" id="1d85-fdf5-4cce-3c49">
+      <characteristics>
+        <characteristic name="Description" typeId="3fef-df7c-7ca9-43cf">The transport&apos;s maximum capacity is 2 models.</characteristic>
+      </characteristics>
+    </profile>
     <profile name="Transport 8" typeId="fab4-73e7-0aea-16c7" typeName="Ability" hidden="false" id="04f0-04ad-69b7-ea55">
       <characteristics>
         <characteristic name="Description" typeId="3fef-df7c-7ca9-43cf">The transport&apos;s maximum capacity is 8 models.</characteristic>
@@ -907,7 +912,7 @@
         <characteristic name="Attack Rank" typeId="c0ba-231e-83aa-bc25">3+</characteristic>
         <characteristic name="Shots" typeId="3f1c-f37d-da24-5cb5">6</characteristic>
         <characteristic name="Pierce" typeId="c64b-0aa6-2366-9f01">0</characteristic>
-        <characteristic name="Damage" typeId="0238-6a5f-b1d1-aeee">1</characteristic>
+        <characteristic name="Damage" typeId="0238-6a5f-b1d1-aeee">2</characteristic>
         <characteristic name="Keywords" typeId="d907-aec7-3314-db1c">Multiattack, Anti-Evade 1</characteristic>
         <characteristic name="Special" typeId="3f92-fbae-a46e-e814"/>
       </characteristics>
@@ -918,12 +923,12 @@
         <characteristic name="Attack Rank" typeId="c0ba-231e-83aa-bc25">3+</characteristic>
         <characteristic name="Shots" typeId="3f1c-f37d-da24-5cb5">10</characteristic>
         <characteristic name="Pierce" typeId="c64b-0aa6-2366-9f01">0</characteristic>
-        <characteristic name="Damage" typeId="0238-6a5f-b1d1-aeee">1</characteristic>
+        <characteristic name="Damage" typeId="0238-6a5f-b1d1-aeee">2</characteristic>
         <characteristic name="Keywords" typeId="d907-aec7-3314-db1c">Multiattack, Anti-Evade 1</characteristic>
         <characteristic name="Special" typeId="3f92-fbae-a46e-e814"/>
       </characteristics>
     </profile>
-    <profile name="Mini Flares" typeId="9fc8-80c1-4272-da85" typeName="Ranged Attack" hidden="false" id="b812-596f-33a7-ea38">
+    <profile name="Micro Flares" typeId="9fc8-80c1-4272-da85" typeName="Ranged Attack" hidden="false" id="b812-596f-33a7-ea38">
       <comment>formula: 3E</comment>
       <characteristics>
         <characteristic name="Range" typeId="a6ad-e685-b5e1-e934">4&quot;</characteristic>
@@ -935,7 +940,7 @@
         <characteristic name="Special" typeId="5230-acd0-bcf8-76a8">An enemy hit by this attack gains -1 evasion.</characteristic>
       </characteristics>
     </profile>
-    <profile name="Mini Flares" typeId="005e-4072-0313-44dc" typeName="Melee Attack" hidden="false" id="baeb-24d1-44f4-6480">
+    <profile name="Micro Flares" typeId="005e-4072-0313-44dc" typeName="Melee Attack" hidden="false" id="baeb-24d1-44f4-6480">
       <comment>formula: 3E</comment>
       <characteristics>
         <characteristic name="Attack Rank" typeId="c0ba-231e-83aa-bc25">8+</characteristic>
@@ -998,7 +1003,7 @@
       <characteristics>
         <characteristic name="Attack Rank" typeId="c0ba-231e-83aa-bc25">4+</characteristic>
         <characteristic name="Shots" typeId="3f1c-f37d-da24-5cb5">2</characteristic>
-        <characteristic name="Pierce" typeId="c64b-0aa6-2366-9f01">0</characteristic>
+        <characteristic name="Pierce" typeId="c64b-0aa6-2366-9f01">1</characteristic>
         <characteristic name="Damage" typeId="0238-6a5f-b1d1-aeee">3</characteristic>
         <characteristic name="Keywords" typeId="d907-aec7-3314-db1c">Multiattack, Adaptive Pierce</characteristic>
         <characteristic name="Special" typeId="3f92-fbae-a46e-e814">When you select this attack, set the target’s base Evasion attribute to 0 until the end of this activation.</characteristic>
@@ -1008,7 +1013,7 @@
       <characteristics>
         <characteristic name="Attack Rank" typeId="c0ba-231e-83aa-bc25">4+</characteristic>
         <characteristic name="Shots" typeId="3f1c-f37d-da24-5cb5">4</characteristic>
-        <characteristic name="Pierce" typeId="c64b-0aa6-2366-9f01">0</characteristic>
+        <characteristic name="Pierce" typeId="c64b-0aa6-2366-9f01">1</characteristic>
         <characteristic name="Damage" typeId="0238-6a5f-b1d1-aeee">3</characteristic>
         <characteristic name="Keywords" typeId="d907-aec7-3314-db1c">Multiattack, Adaptive Pierce</characteristic>
         <characteristic name="Special" typeId="3f92-fbae-a46e-e814">When you select this attack, set the target’s base Evasion attribute to 0 until the end of this activation.</characteristic>
@@ -1019,7 +1024,7 @@
         <characteristic name="Range" typeId="a6ad-e685-b5e1-e934">6&quot;</characteristic>
         <characteristic name="Attack Rank" typeId="808e-dd98-786f-dd91">4+</characteristic>
         <characteristic name="Shots" typeId="9a69-7a7b-f4ef-2f54">2</characteristic>
-        <characteristic name="Pierce" typeId="0bd9-2800-9c43-74f0">0</characteristic>
+        <characteristic name="Pierce" typeId="0bd9-2800-9c43-74f0">1</characteristic>
         <characteristic name="Damage" typeId="6d46-9a3d-b123-1b78">3</characteristic>
         <characteristic name="Keywords" typeId="a96e-7ab8-ecf7-c540">Multiattack, Adaptive Pierce</characteristic>
         <characteristic name="Special" typeId="5230-acd0-bcf8-76a8">When you select this attack, set the target’s base Evasion attribute to 0 until the end of this activation.</characteristic>
@@ -1030,7 +1035,7 @@
         <characteristic name="Range" typeId="a6ad-e685-b5e1-e934">6&quot;</characteristic>
         <characteristic name="Attack Rank" typeId="808e-dd98-786f-dd91">4+</characteristic>
         <characteristic name="Shots" typeId="9a69-7a7b-f4ef-2f54">4</characteristic>
-        <characteristic name="Pierce" typeId="0bd9-2800-9c43-74f0">0</characteristic>
+        <characteristic name="Pierce" typeId="0bd9-2800-9c43-74f0">1</characteristic>
         <characteristic name="Damage" typeId="6d46-9a3d-b123-1b78">3</characteristic>
         <characteristic name="Keywords" typeId="a96e-7ab8-ecf7-c540">Multiattack, Adaptive Pierce</characteristic>
         <characteristic name="Special" typeId="5230-acd0-bcf8-76a8">When you select this attack, set the target’s base Evasion attribute to 0 until the end of this activation.</characteristic>
@@ -1111,7 +1116,7 @@
     </profile>
     <profile name="Breath Weapon (Ice) - Standard" typeId="9fc8-80c1-4272-da85" typeName="Ranged Attack" hidden="false" id="99c6-574b-087f-3dc5">
       <characteristics>
-        <characteristic name="Range" typeId="a6ad-e685-b5e1-e934">12&quot;</characteristic>
+        <characteristic name="Range" typeId="a6ad-e685-b5e1-e934">14&quot;</characteristic>
         <characteristic name="Attack Rank" typeId="808e-dd98-786f-dd91">3+</characteristic>
         <characteristic name="Shots" typeId="9a69-7a7b-f4ef-2f54">4</characteristic>
         <characteristic name="Pierce" typeId="0bd9-2800-9c43-74f0">1</characteristic>
@@ -1122,7 +1127,7 @@
     </profile>
     <profile name="Breath Weapon (Ice) - High Power" typeId="9fc8-80c1-4272-da85" typeName="Ranged Attack" hidden="false" id="c398-f07e-282a-b22e">
       <characteristics>
-        <characteristic name="Range" typeId="a6ad-e685-b5e1-e934">12&quot;</characteristic>
+        <characteristic name="Range" typeId="a6ad-e685-b5e1-e934">14&quot;</characteristic>
         <characteristic name="Attack Rank" typeId="808e-dd98-786f-dd91">3+</characteristic>
         <characteristic name="Shots" typeId="9a69-7a7b-f4ef-2f54">6</characteristic>
         <characteristic name="Pierce" typeId="0bd9-2800-9c43-74f0">1</characteristic>
@@ -1255,10 +1260,12 @@
       <alias>Repair 4</alias>
     </rule>
     <rule name="Transport X" id="8a2b-0970-351a-2d12" hidden="false">
-      <description>A fighter with this ability may carry Infantry Fighters, with a capacity up to X models. The following two Fast abilities are available.
-- Embarking [Fast ability, Cost 0]: Before or after a Transport takes a move action, if it is within 2” of a friendly Infantry Fighter, as a fast ability, that Fighter may embark within the transport. When an Infantry fighter ends its move action within 2” of a friendly transport, as a fast ability, it may embark. Remove the embarking Fighters from the battlefield, and set them aside, along with any tokens, damage, or Markers.
-- Disembarking [Fast ability, Cost 0]: When a transport or an Infantry Fighter inside the transport is selected for a move, the Fighter(s) within the transport may exit it and be placed on the battlefield within 2”. If the transport is moving, this may be done either before or after the move (but not both), and any number of Fighters may disembark. When selected for an Infantry Fighter, this is done before the move, and only the acting Fighter may disembark. Set the disembarking fighters up on the battlefield within 2” of the transport, along with any tokens, damage, or Markers.
-If a transport is destroyed while Fighters are inside of it, roll a number of dice equal to the number of models inside. For each result below the destroyed Fighter’s Defense Rank, deal 1 deadly damage to a model inside of it. Then, remove it from the battlefield and place all previously embarked Fighters as close to where the destroyed Fighter was as possible. Any Fighters that cannot be placed within 2” of where the transport was are also destroyed.</description>
+      <description>A fighter with this ability may carry Infantry Fighters, with a capacity up to X models. The following two Fast abilities are available to the transport and friendly Infantry fighters within 2” of it.
+- Embarking [Fast ability, Cost 0]: When a Transport starts or ends its move action within 2” of a friendly Infantry Fighter, as a fast ability, that Fighter may embark within the transport. When an Infantry fighter ends its move action within 2” of a friendly transport, as a fast ability, it may embark. Remove the embarking Fighters from the battlefield, and set them aside, along with any tokens, damage, or Markers.
+- Disembarking [Fast ability, Cost 0]: When a transport is selected for a move, the Fighter(s) within the transport may exit it and be placed on the battlefield within 2”. If the transport is moving, this may be done either before or after the move (but not both or during), and any number of Fighters may disembark. When an Infantry Fighter inside a transport is selected to move, they may first disembark. Only the acting Fighter may disembark. Set the disembarking fighters up on the battlefield within 2” of the transport, along with any tokens, damage, or Markers.
+If a transport is destroyed while Fighters are inside of it, roll a number of dice equal to the number of models inside. For each result below the destroyed Fighter’s Defense Rank, deal 1 deadly damage to a model inside of it. Then, remove it from the battlefield and place all previously embarked Fighters as close to where the destroyed Fighter was as possible. Any Fighters that cannot be placed within 2” of where the transport was are also destroyed.
+Embarked Fighters: While embarked, a Fighter is not on the battlefield. It cannot be targeted, and cannot be on, claim, or contest a POI. It may only activate to take a Move action, disembarking first. It still counts as a remaining Fighter for Priority, and as on the table for End of Game Scoring.</description>
+      <alias>Transport 2</alias>
       <alias>Transport 3</alias>
       <alias>Transport 4</alias>
       <alias>Transport 5</alias>
@@ -1275,7 +1282,7 @@ If a transport is destroyed while Fighters are inside of it, roll a number of di
       <alias>[I]</alias>
     </rule>
     <rule name="Multiattack" id="39a3-54fd-c4cf-4c71" hidden="false">
-      <description>This profile may be selected alongside other Multiattack profiles when making an attack. Profiles without the Multiattack keyword may not be combined with any other profile.</description>
+      <description>This profile may be selected alongside other Multiattack profiles when making an attack. Profiles without the Multiattack keyword may not be combined with any other profile. Each multiattack profile must still be paid for according to its power level.</description>
     </rule>
     <rule name="Charge X" id="10aa-e86a-9c06-6a42" hidden="false">
       <description>When making an attack with this profile, the attacking player may spend up to X energy to perform a charge. (Making a Charge: Section 6.2.1)</description>
