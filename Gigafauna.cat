@@ -119,6 +119,7 @@
         <infoLink name="Charge X" id="0bc0-a948-6895-53db" hidden="false" type="rule" targetId="10aa-e86a-9c06-6a42"/>
         <infoLink name="Anti-Evade X" id="5f51-8084-23b7-1573" hidden="false" type="rule" targetId="4430-4387-077e-36f0"/>
         <infoLink name="Adaptive Pierce" id="24a5-4d72-9d7e-b5e7" hidden="false" type="rule" targetId="f6e2-a9dc-f7a6-8f04"/>
+        <infoLink name="Stealthy" id="0a5d-1ae2-6f80-7567" hidden="false" type="profile" targetId="84b7-c604-53f4-0598"/>
       </infoLinks>
       <constraints>
         <constraint type="max" value="4" field="selections" scope="roster" shared="true" id="0a07-bb5f-80ea-ad11" includeChildSelections="true"/>
@@ -127,7 +128,7 @@
     <selectionEntry type="unit" import="true" name="Apeman" hidden="false" id="8ee8-d653-fb66-d42f">
       <costs>
         <cost name="Cost" typeId="43fa-d16d-76dd-49fc" value="15"/>
-        <cost name="Energy" typeId="cd96-6462-1dd8-6a53" value="5"/>
+        <cost name="Energy" typeId="cd96-6462-1dd8-6a53" value="8"/>
       </costs>
       <categoryLinks>
         <categoryLink targetId="cb2a-dcde-daa4-844d" id="e030-66f3-2250-25fb" primary="true" name="Non-Infantry"/>
@@ -145,6 +146,7 @@
         <infoLink name="Digging In" id="00e9-6691-032c-5fca" hidden="false" type="rule" targetId="45e6-47d4-678f-3192"/>
         <infoLink name="Multiattack" id="fe6f-518a-af99-ca47" hidden="false" type="rule" targetId="39a3-54fd-c4cf-4c71"/>
         <infoLink name="Charge X" id="79c9-978b-eaa7-5ce0" hidden="false" type="rule" targetId="10aa-e86a-9c06-6a42"/>
+        <infoLink name="Energetic" id="8912-fe1a-1b5f-629d" hidden="false" type="profile" targetId="e309-c5ee-965a-6d04"/>
       </infoLinks>
       <constraints>
         <constraint type="max" value="4" field="selections" scope="roster" shared="true" id="aa87-1d05-6ec1-b868" includeChildSelections="true"/>
@@ -204,7 +206,7 @@
       <profiles>
         <profile name="Curl Up" typeId="fab4-73e7-0aea-16c7" typeName="Ability" hidden="false" id="5753-a1aa-1ddb-c44d">
           <characteristics>
-            <characteristic name="Description" typeId="3fef-df7c-7ca9-43cf">[Passive]: The first time this model takes the Evade action each round, also reduce its Defense rank by 1 and its Move by 1 for the remainder of the round. This Defense bonus and Move reduction cannot be stacked.</characteristic>
+            <characteristic name="Description" typeId="3fef-df7c-7ca9-43cf">[Passive]: When this model takes the Evade action, also reduce its Defense Rank by 1 and its Move by 1. This Defense bonus and Move reduction cannot be stacked.</characteristic>
           </characteristics>
         </profile>
         <profile name="Teeming Swarm" typeId="fab4-73e7-0aea-16c7" typeName="Ability" hidden="false" id="57f5-56f2-4b0b-50ea">
@@ -254,7 +256,7 @@
     </profile>
     <profile name="Two-Headed Bog Dragon" typeId="a347-e620-83ec-5474" typeName="Fighter" hidden="false" id="3e44-41f9-5480-e378">
       <characteristics>
-        <characteristic name="Base Size" typeId="6cef-af56-9c4e-a864">60mm</characteristic>
+        <characteristic name="Base Size" typeId="6cef-af56-9c4e-a864">90mmx52mm</characteristic>
         <characteristic name="HP" typeId="f257-8c1b-5311-7a09">21</characteristic>
         <characteristic name="EP" typeId="1a52-8b4d-5659-2724">5</characteristic>
         <characteristic name="Defense Rank" typeId="f034-bd70-8978-9bef">5+</characteristic>
@@ -267,7 +269,7 @@
       <characteristics>
         <characteristic name="Base Size" typeId="6cef-af56-9c4e-a864">60mm</characteristic>
         <characteristic name="HP" typeId="f257-8c1b-5311-7a09">22</characteristic>
-        <characteristic name="EP" typeId="1a52-8b4d-5659-2724">5</characteristic>
+        <characteristic name="EP" typeId="1a52-8b4d-5659-2724">8</characteristic>
         <characteristic name="Defense Rank" typeId="f034-bd70-8978-9bef">7+</characteristic>
         <characteristic name="Evasion" typeId="3c24-d874-15d8-df30">3</characteristic>
         <characteristic name="Speed" typeId="f61c-2154-0e40-daf2">4”</characteristic>
@@ -343,17 +345,17 @@
   </entryLinks>
   <rules>
     <rule name="Instinctual Adaptations" id="a5f5-5c4f-2219-c5cb" hidden="false">
-      <description>Each round, during the Prep Phase (step 5), choose one of the following effects for the round.
-- All your non-infantry Fighters improve their Defense Rank by 1. Decrease your PEP by 2.
-- All your non-infantry Fighters gain the Fast Claim ability. All of your non-infantry Fighters gain the Conspicuous ability.
-- All your Fighters gain the Evasive Maneuvers ability. Reduce your Charge keywords by 1 (minimum 0).
-- All your Fighters gain Repair 2.</description>
+      <description>Each round, during the Prep Phase, choose one of the following effects for the round.
+- All of your non-infantry Fighters improve their Defense Rank by 1. Decrease your PEP by 2.
+- All of your non-infantry Fighters gain the Fast Claim ability. All of your non-infantry Fighters gain the Conspicuous ability.
+- All of your Fighters gain the Evasive Maneuvers ability. Reduce your Charge keywords by 1 (minimum 0).
+- All of your Fighters gain Repair 2.</description>
     </rule>
     <rule name="Innate Vigor" id="b2a7-f770-79b5-b331" hidden="false">
       <description>When you spend your last energy, roll a d10. Gain energy equal to the result (once per round).</description>
     </rule>
     <rule name="Frenzy" id="8f76-2e92-90c9-5af5" hidden="false">
-      <description>When a friendly fighter destroys an enemy fighter, you may spend an energy to remove an activation marker from that friendly fighter (they are still considered to have acted during your turn).</description>
+      <description>When a friendly fighter destroys an enemy fighter, you may spend an energy to remove an activation marker from that friendly fighter (they are still considered to have performed an activation during your turn).</description>
     </rule>
   </rules>
 </catalogue>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<gameSystem id="sys-faa2-1e7e-e47d-94d8" name="MyGame" battleScribeVersion="2.03" revision="30" type="gameSystem" xmlns="http://www.battlescribe.net/schema/gameSystemSchema">
+<gameSystem id="sys-faa2-1e7e-e47d-94d8" name="MyGame" battleScribeVersion="2.03" revision="31" type="gameSystem" xmlns="http://www.battlescribe.net/schema/gameSystemSchema">
   <categoryEntries>
     <categoryEntry name="Infantry" id="default-category"/>
     <categoryEntry name="Non-Infantry" id="cb2a-dcde-daa4-844d" hidden="false"/>
@@ -214,7 +214,7 @@
         <characteristic name="Special" typeId="3f92-fbae-a46e-e814"/>
       </characteristics>
     </profile>
-    <profile name="Energy Bayonette" typeId="005e-4072-0313-44dc" typeName="Melee Attack" hidden="false" id="cbf1-3f35-23c2-05ed">
+    <profile name="Energy Bayonet" typeId="005e-4072-0313-44dc" typeName="Melee Attack" hidden="false" id="cbf1-3f35-23c2-05ed">
       <comment>formula: E+1</comment>
       <characteristics>
         <characteristic name="Attack Rank" typeId="c0ba-231e-83aa-bc25">2+</characteristic>
@@ -508,7 +508,7 @@
         <characteristic name="Special" typeId="3f92-fbae-a46e-e814"/>
       </characteristics>
     </profile>
-    <profile name="Entropy Blast Mordor - Standard" typeId="9fc8-80c1-4272-da85" typeName="Ranged Attack" hidden="false" id="901d-7fae-1133-86ae">
+    <profile name="Entropy Blast Mortar - Standard" typeId="9fc8-80c1-4272-da85" typeName="Ranged Attack" hidden="false" id="901d-7fae-1133-86ae">
       <characteristics>
         <characteristic name="Range" typeId="a6ad-e685-b5e1-e934">15.7&quot;</characteristic>
         <characteristic name="Attack Rank" typeId="808e-dd98-786f-dd91">6+</characteristic>
@@ -519,7 +519,7 @@
         <characteristic name="Special" typeId="5230-acd0-bcf8-76a8"/>
       </characteristics>
     </profile>
-    <profile name="Entropy Blast Mordor - High Power" typeId="9fc8-80c1-4272-da85" typeName="Ranged Attack" hidden="false" id="0c12-2be4-31cd-eff9">
+    <profile name="Entropy Blast Mortar - High Power" typeId="9fc8-80c1-4272-da85" typeName="Ranged Attack" hidden="false" id="0c12-2be4-31cd-eff9">
       <characteristics>
         <characteristic name="Range" typeId="a6ad-e685-b5e1-e934">15.7&quot;</characteristic>
         <characteristic name="Attack Rank" typeId="808e-dd98-786f-dd91">7+</characteristic>
@@ -596,7 +596,7 @@
         <characteristic name="Pierce" typeId="0bd9-2800-9c43-74f0">2</characteristic>
         <characteristic name="Damage" typeId="6d46-9a3d-b123-1b78">1</characteristic>
         <characteristic name="Keywords" typeId="a96e-7ab8-ecf7-c540">Anti-Evade 1</characteristic>
-        <characteristic name="Special" typeId="5230-acd0-bcf8-76a8">If a target loses HP to this attack, deal one additional automatic hit to that target (this is also saved at Pierce 2)</characteristic>
+        <characteristic name="Special" typeId="5230-acd0-bcf8-76a8">If a target loses HP to this attack, deal one additional automatic hit to that target (this is also saved at Pierce 2, Damage 1)</characteristic>
       </characteristics>
     </profile>
     <profile name="Bigger Battering Ram" typeId="005e-4072-0313-44dc" typeName="Melee Attack" hidden="false" id="a33b-900b-a57e-b7b7">
@@ -692,7 +692,7 @@
     </profile>
     <profile name="Conspicuous" typeId="fab4-73e7-0aea-16c7" typeName="Ability" hidden="false" id="86c4-f3c3-7d5c-1637">
       <characteristics>
-        <characteristic name="Description" typeId="3fef-df7c-7ca9-43cf">[Passive]: This Fighter can not take the Evade action.</characteristic>
+        <characteristic name="Description" typeId="3fef-df7c-7ca9-43cf">[Passive]: This Fighter cannot take the Evade action.</characteristic>
       </characteristics>
     </profile>
     <profile name="Mini-Bombs - 1 Energy" typeId="9fc8-80c1-4272-da85" typeName="Ranged Attack" hidden="false" id="29fa-0c7b-95ee-bd0d">
@@ -986,7 +986,7 @@
     </profile>
     <profile name="Distraction Field" typeId="fab4-73e7-0aea-16c7" typeName="Ability" hidden="false" id="ca5d-3d6f-cc96-3fc5">
       <characteristics>
-        <characteristic name="Description" typeId="3fef-df7c-7ca9-43cf">[Passive]: Friendly Fighters that do not have the Distraction Field ability within 6&quot; of this model gain +1 to their Evasion.</characteristic>
+        <characteristic name="Description" typeId="3fef-df7c-7ca9-43cf">[Passive]: This Fighter grants +1 Evasion to each Friendly Fighter within 6” without the Distraction Field ability.</characteristic>
       </characteristics>
     </profile>
     <profile name="Energetic" typeId="fab4-73e7-0aea-16c7" typeName="Ability" hidden="false" id="e309-c5ee-965a-6d04">
@@ -996,7 +996,7 @@
     </profile>
     <profile name="Mini-Bombs" typeId="fab4-73e7-0aea-16c7" typeName="Ability" hidden="false" id="4733-d5c2-3657-d949">
       <characteristics>
-        <characteristic name="Description" typeId="3fef-df7c-7ca9-43cf">[Fast, Cost 1-2]: After a Fighter with this ability takes a combat action, as a fast action they may make a Melee or Ranged attack with the Mini-Bombs profile (this does not require the Multiattack keyword). It is resolved as if it were a normal attack, however, only costs 1 or 2 energy. This attack profile may only be used as part of this fast action.</characteristic>
+        <characteristic name="Description" typeId="3fef-df7c-7ca9-43cf">[Fast, Cost 1-2]: After a Fighter with this ability takes a combat action, as a fast ability they may make a Melee or Ranged attack with the Mini-Bombs profile (this does not require the Multiattack keyword). It is resolved as if it were a normal attack, however, only costs 1 or 2 energy. This attack profile may only be used as part of this fast ability.</characteristic>
       </characteristics>
     </profile>
     <profile name="Breath Weapon (Energy) - Standard" typeId="005e-4072-0313-44dc" typeName="Melee Attack" hidden="false" id="21d5-e71a-4abe-fa9c">
@@ -1006,7 +1006,7 @@
         <characteristic name="Pierce" typeId="c64b-0aa6-2366-9f01">1</characteristic>
         <characteristic name="Damage" typeId="0238-6a5f-b1d1-aeee">3</characteristic>
         <characteristic name="Keywords" typeId="d907-aec7-3314-db1c">Multiattack, Adaptive Pierce</characteristic>
-        <characteristic name="Special" typeId="3f92-fbae-a46e-e814">When you select this attack, set the target’s base Evasion attribute to 0 until the end of this activation.</characteristic>
+        <characteristic name="Special" typeId="3f92-fbae-a46e-e814">When you select a target for this attack, set the target’s base Evasion attribute to 0 until the end of this activation.</characteristic>
       </characteristics>
     </profile>
     <profile name="Breath Weapon (Energy) - High Power" typeId="005e-4072-0313-44dc" typeName="Melee Attack" hidden="false" id="c989-07c5-4503-d6f7">
@@ -1016,7 +1016,7 @@
         <characteristic name="Pierce" typeId="c64b-0aa6-2366-9f01">1</characteristic>
         <characteristic name="Damage" typeId="0238-6a5f-b1d1-aeee">3</characteristic>
         <characteristic name="Keywords" typeId="d907-aec7-3314-db1c">Multiattack, Adaptive Pierce</characteristic>
-        <characteristic name="Special" typeId="3f92-fbae-a46e-e814">When you select this attack, set the target’s base Evasion attribute to 0 until the end of this activation.</characteristic>
+        <characteristic name="Special" typeId="3f92-fbae-a46e-e814">When you select a target for this attack, set the target’s base Evasion attribute to 0 until the end of this activation.</characteristic>
       </characteristics>
     </profile>
     <profile name="Breath Weapon (Energy) - Standard" typeId="9fc8-80c1-4272-da85" typeName="Ranged Attack" hidden="false" id="4739-d956-116e-962f">
@@ -1027,7 +1027,7 @@
         <characteristic name="Pierce" typeId="0bd9-2800-9c43-74f0">1</characteristic>
         <characteristic name="Damage" typeId="6d46-9a3d-b123-1b78">3</characteristic>
         <characteristic name="Keywords" typeId="a96e-7ab8-ecf7-c540">Multiattack, Adaptive Pierce</characteristic>
-        <characteristic name="Special" typeId="5230-acd0-bcf8-76a8">When you select this attack, set the target’s base Evasion attribute to 0 until the end of this activation.</characteristic>
+        <characteristic name="Special" typeId="5230-acd0-bcf8-76a8">When you select a target for this attack, set the target’s base Evasion attribute to 0 until the end of this activation.</characteristic>
       </characteristics>
     </profile>
     <profile name="Breath Weapon (Energy) - High Power" typeId="9fc8-80c1-4272-da85" typeName="Ranged Attack" hidden="false" id="fb7f-e47a-258a-8a31">
@@ -1038,7 +1038,7 @@
         <characteristic name="Pierce" typeId="0bd9-2800-9c43-74f0">1</characteristic>
         <characteristic name="Damage" typeId="6d46-9a3d-b123-1b78">3</characteristic>
         <characteristic name="Keywords" typeId="a96e-7ab8-ecf7-c540">Multiattack, Adaptive Pierce</characteristic>
-        <characteristic name="Special" typeId="5230-acd0-bcf8-76a8">When you select this attack, set the target’s base Evasion attribute to 0 until the end of this activation.</characteristic>
+        <characteristic name="Special" typeId="5230-acd0-bcf8-76a8">When you select a target for this attack, set the target’s base Evasion attribute to 0 until the end of this activation.</characteristic>
       </characteristics>
     </profile>
     <profile name="Claws - Standard" typeId="005e-4072-0313-44dc" typeName="Melee Attack" hidden="false" id="136c-938d-33bd-d840">
@@ -1236,7 +1236,7 @@
         <characteristic name="Shots" typeId="3f1c-f37d-da24-5cb5">4</characteristic>
         <characteristic name="Pierce" typeId="c64b-0aa6-2366-9f01">3</characteristic>
         <characteristic name="Damage" typeId="0238-6a5f-b1d1-aeee">2</characteristic>
-        <characteristic name="Keywords" typeId="d907-aec7-3314-db1c">Charge 2</characteristic>
+        <characteristic name="Keywords" typeId="d907-aec7-3314-db1c">Charge 1</characteristic>
         <characteristic name="Special" typeId="3f92-fbae-a46e-e814"/>
       </characteristics>
     </profile>
@@ -1246,7 +1246,7 @@
         <characteristic name="Shots" typeId="3f1c-f37d-da24-5cb5">8</characteristic>
         <characteristic name="Pierce" typeId="c64b-0aa6-2366-9f01">3</characteristic>
         <characteristic name="Damage" typeId="0238-6a5f-b1d1-aeee">2</characteristic>
-        <characteristic name="Keywords" typeId="d907-aec7-3314-db1c">Charge 2</characteristic>
+        <characteristic name="Keywords" typeId="d907-aec7-3314-db1c">Charge 1</characteristic>
         <characteristic name="Special" typeId="3f92-fbae-a46e-e814"/>
       </characteristics>
     </profile>
@@ -1314,7 +1314,7 @@ Embarked Fighters: While embarked, a Fighter is not on the battlefield. It canno
       <description>You may not have more than 3 of this profile in your roster.</description>
     </rule>
     <rule name="Stealthy" id="c984-487a-4bf1-8c4e" hidden="false">
-      <description>[Passive]: If this Fighter has no Combat activation markers, it gains +1 Evasion against Ranged attacks.</description>
+      <description>[Passive]: If this Fighter has no Combat action markers, it gains +1 Evasion against Ranged attacks.</description>
     </rule>
     <rule name="Power to Shields!" id="764f-3162-b336-9a0e" hidden="false">
       <description>Before rolling any saves, the defending player may spend up to 2 energy. For each energy spent, two additional d10 are added to the save roll (this may not add more dice than the initial roll). After rolling all dice, the defending player removes that same number of results (successes or failures), before applying damage.

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="c5cd-832b-b5f4-8c23" name="Intergalactic Federation of Earth Nations" gameSystemId="sys-faa2-1e7e-e47d-94d8" gameSystemRevision="2" revision="20" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="c5cd-832b-b5f4-8c23" name="Intergalactic Federation of Earth Nations" gameSystemId="sys-faa2-1e7e-e47d-94d8" gameSystemRevision="2" revision="21" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedSelectionEntries>
     <selectionEntry type="unit" import="true" name="Mid-Size Walker" hidden="false" id="aac6-5242-de76-7da6">
       <infoLinks>
@@ -49,13 +49,14 @@
         <infoLink name="Power to Shields!" id="fe21-2c39-1f61-6985" hidden="false" type="rule" targetId="764f-3162-b336-9a0e"/>
         <infoLink name="Digging In" id="b0cd-1350-3798-58a9" hidden="false" type="rule" targetId="45e6-47d4-678f-3192"/>
         <infoLink name="Charge X" id="4e17-c8c2-91af-4a41" hidden="false" type="rule" targetId="10aa-e86a-9c06-6a42"/>
+        <infoLink name="Limit 3" id="1ba3-cbbd-eea7-5a15" hidden="false" type="rule" targetId="7d6c-71b3-1b61-a0d4"/>
       </infoLinks>
       <costs>
         <cost name="Cost" typeId="43fa-d16d-76dd-49fc" value="12"/>
         <cost name="Energy" typeId="cd96-6462-1dd8-6a53" value="5"/>
       </costs>
       <constraints>
-        <constraint type="max" value="4" field="selections" scope="roster" shared="true" id="0f53-8f7b-dea8-903a" includeChildSelections="true"/>
+        <constraint type="max" value="3" field="selections" scope="roster" shared="true" id="0f53-8f7b-dea8-903a" includeChildSelections="true"/>
       </constraints>
       <profiles>
         <profile name="Specialist" typeId="fab4-73e7-0aea-16c7" typeName="Ability" hidden="false" id="cf48-9228-21f5-f68d">
@@ -72,7 +73,7 @@
         <infoLink name="Heavy Burst Rifle - High Power" id="e2fd-c12d-badb-feea" hidden="false" type="profile" targetId="f4d0-1f63-557e-a1d5"/>
         <infoLink name="Heavy Machine Gun - Standard" id="3bb1-2969-6844-c374" hidden="false" type="profile" targetId="6c3e-9a79-e437-c70f"/>
         <infoLink name="Heavy Machine Gun - High Power" id="0bec-5f8a-a672-4fc9" hidden="false" type="profile" targetId="1dfa-0323-76a1-7399"/>
-        <infoLink name="Energy Bayonette" id="e2dd-d713-7dc3-d7c3" hidden="false" type="profile" targetId="cbf1-3f35-23c2-05ed"/>
+        <infoLink name="Energy Bayonet" id="e2dd-d713-7dc3-d7c3" hidden="false" type="profile" targetId="cbf1-3f35-23c2-05ed"/>
         <infoLink name="Energy Disruption" id="128c-919b-d6c6-bce4" hidden="false" type="profile" targetId="1b82-b7e6-2462-3f3f"/>
         <infoLink name="Digging In" id="204c-0d4d-962b-8ac4" hidden="false" type="rule" targetId="45e6-47d4-678f-3192"/>
         <infoLink name="Power to Shields!" id="4a55-b629-b6a5-90a0" hidden="false" type="rule" targetId="764f-3162-b336-9a0e"/>
@@ -100,7 +101,7 @@
         <infoLink name="Burst Destructor - High Power" id="fd0e-8675-43f4-e40d" hidden="false" type="profile" targetId="f91c-a925-9961-6eec"/>
         <infoLink name="Heavy Machine Gun - Standard" id="5172-9b0a-fe5c-5364" hidden="false" type="profile" targetId="6c3e-9a79-e437-c70f"/>
         <infoLink name="Heavy Machine Gun - High Power" id="ef83-6c0b-5c6d-50f1" hidden="false" type="profile" targetId="1dfa-0323-76a1-7399"/>
-        <infoLink name="Energy Bayonette" id="a899-d467-2e1b-2fa8" hidden="false" type="profile" targetId="cbf1-3f35-23c2-05ed"/>
+        <infoLink name="Energy Bayonet" id="a899-d467-2e1b-2fa8" hidden="false" type="profile" targetId="cbf1-3f35-23c2-05ed"/>
         <infoLink name="Walker Stomps" id="f7c5-3c6d-7e19-b16b" hidden="false" type="profile" targetId="b5a2-5479-4c7a-890b"/>
         <infoLink name="Mini-Bombs - 1 Energy" id="7b1f-4d82-0a3c-9e56" hidden="false" type="profile" targetId="29fa-0c7b-95ee-bd0d"/>
         <infoLink name="Mini-Bombs - 2 Energy" id="4eb3-5a5d-d981-c5d2" hidden="false" type="profile" targetId="5c1b-f632-ee3b-d1ea"/>
@@ -419,11 +420,11 @@
   </entryLinks>
   <rules>
     <rule name="Earth&apos;s Finest" id="53c4-d31c-3305-8252" hidden="false">
-      <description>Each round, during the Prep Phase (step 5), choose one of the following effects for the round.
+      <description>Each round, during the Prep Phase, choose one of the following effects for the round.
 - Increase your PEP by 3 and gain 3 Energy.
 - Increase the Speed of each of your active Fighters by 0.5” this round.
 - Immediately heal up to 6 HP from among your active Fighters.
-- Once during this round, you may take a third action during your turn.</description>
+- Once during this round, you may take a third activation during your turn.</description>
     </rule>
   </rules>
 </catalogue>

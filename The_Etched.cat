@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="0d80-9631-4108-5658" name="The Etched" gameSystemId="sys-faa2-1e7e-e47d-94d8" gameSystemRevision="7" revision="25" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="0d80-9631-4108-5658" name="The Etched" gameSystemId="sys-faa2-1e7e-e47d-94d8" gameSystemRevision="7" revision="26" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedSelectionEntries>
     <selectionEntry type="unit" import="true" name="Standard Chassis" hidden="false" id="496b-28fc-2b6f-e069">
       <costs>
@@ -466,7 +466,7 @@
         <constraint type="max" value="4" field="selections" scope="roster" shared="true" id="dd21-2446-e835-f559" includeChildSelections="true"/>
       </constraints>
       <profiles>
-        <profile name="Noisey" typeId="fab4-73e7-0aea-16c7" typeName="Ability" hidden="false" id="954c-3f0e-011c-8a9f">
+        <profile name="Noisy" typeId="fab4-73e7-0aea-16c7" typeName="Ability" hidden="false" id="954c-3f0e-011c-8a9f">
           <characteristics>
             <characteristic name="Description" typeId="3fef-df7c-7ca9-43cf">[Passive]: If this Fighter has any Combat activation markers, it gains the Distraction Field ability (it does not have it otherwise).</characteristic>
           </characteristics>
@@ -805,7 +805,7 @@
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Carrier" hidden="false" id="a35c-793d-5c2c-9bef">
       <costs>
-        <cost name="Cost" typeId="43fa-d16d-76dd-49fc" value="10"/>
+        <cost name="Cost" typeId="43fa-d16d-76dd-49fc" value="11"/>
         <cost name="Energy" typeId="cd96-6462-1dd8-6a53" value="5"/>
       </costs>
       <categoryLinks>
@@ -909,7 +909,7 @@
     </profile>
     <profile name="Custom Built Fighters" typeId="fab4-73e7-0aea-16c7" typeName="Ability" hidden="false" id="4491-40a5-9e1e-6f60">
       <characteristics>
-        <characteristic name="Description" typeId="3fef-df7c-7ca9-43cf">[Passive]: Fighters with the Custom Built Fighters ability come with only basic equipment, but can be upgraded with additional equipment from the Etched Armory. They will have a number of weapon mounts and system mounts which may be equipped with weapons and systems respectively. Light Mounts may only be equipped with light weapons or systems. Heavy Mounts may be equipped with light or heavy weapons or systems. Mounts are not required to be filled. Each piece of Equipment may only be selected once per fighter.</characteristic>
+        <characteristic name="Description" typeId="3fef-df7c-7ca9-43cf">[Passive]: Fighters with the Custom Built Fighters ability come with only basic equipment, but can be upgraded with additional equipment from the Etched Armory when added to your roster. They will have a number of weapon mounts and system mounts which may be equipped with weapons and systems respectively. Light Mounts may only be equipped with light weapons or systems. Heavy Mounts may be equipped with light or heavy weapons or systems. Mounts are not required to be filled. Each piece of Equipment may only be selected once per fighter.</characteristic>
       </characteristics>
     </profile>
     <profile name="Simple Repair Kit" typeId="fab4-73e7-0aea-16c7" typeName="Ability" hidden="false" id="596d-8fd5-b272-2a13">
@@ -950,7 +950,7 @@
     <profile name="Carrier" typeId="a347-e620-83ec-5474" typeName="Fighter" hidden="false" id="a248-d4fe-da32-b146">
       <characteristics>
         <characteristic name="Base Size" typeId="6cef-af56-9c4e-a864">100mm</characteristic>
-        <characteristic name="HP" typeId="f257-8c1b-5311-7a09">26</characteristic>
+        <characteristic name="HP" typeId="f257-8c1b-5311-7a09">25</characteristic>
         <characteristic name="EP" typeId="1a52-8b4d-5659-2724">5</characteristic>
         <characteristic name="Defense Rank" typeId="f034-bd70-8978-9bef">3+</characteristic>
         <characteristic name="Evasion" typeId="3c24-d874-15d8-df30">1</characteristic>
@@ -1023,7 +1023,7 @@
   </entryLinks>
   <rules>
     <rule name="OTA Patching" id="b55d-3104-eaa8-9917" hidden="false">
-      <description>During the Prep Phase (step 5) you may place up to 5 activation markers of any type among your active Fighters. Then, for each Fighter that received any markers this way, they receive the following benefits (cumulative)
+      <description>During the Prep Phase you may place up to 5 activation markers of any type among your active Fighters. Then, for each Fighter that received any markers this way, they receive the following benefits (cumulative)
 - 1+ Marker(s): You may immediately heal up to 1 HP from that Fighter for each marker it received.
 - 2+ Markers: That Fighter’s Defense Rank is improved by 1 this round. (lowered eg. 4+ -&gt; 3+)
 - 3+ Markers: That Fighter gains +1 Evasion this round.</description>

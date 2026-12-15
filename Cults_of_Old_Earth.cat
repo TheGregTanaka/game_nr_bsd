@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="3d49-5d5b-c269-91fb" name="Cults of Old Earth" gameSystemId="sys-faa2-1e7e-e47d-94d8" gameSystemRevision="6" revision="17" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="3d49-5d5b-c269-91fb" name="Cults of Old Earth" gameSystemId="sys-faa2-1e7e-e47d-94d8" gameSystemRevision="6" revision="18" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedSelectionEntries>
     <selectionEntry type="unit" import="true" name="Light Warsuit" hidden="false" id="5bc9-d808-1cc3-ed1e">
       <costs>
@@ -132,8 +132,8 @@
         <categoryLink targetId="f309-e3c4-1038-297c" id="2fa2-dff8-004b-fd10" primary="false" name="Fighter"/>
       </categoryLinks>
       <infoLinks>
-        <infoLink name="Entropy Blast Mordor - Standard" id="8fee-04c2-f8ea-cc00" hidden="false" type="profile" targetId="901d-7fae-1133-86ae"/>
-        <infoLink name="Entropy Blast Mordor - High Power" id="7c7a-a306-94d4-c100" hidden="false" type="profile" targetId="0c12-2be4-31cd-eff9"/>
+        <infoLink name="Entropy Blast Mortar - Standard" id="8fee-04c2-f8ea-cc00" hidden="false" type="profile" targetId="901d-7fae-1133-86ae"/>
+        <infoLink name="Entropy Blast Mortar - High Power" id="7c7a-a306-94d4-c100" hidden="false" type="profile" targetId="0c12-2be4-31cd-eff9"/>
         <infoLink name="Plasma Accelerator - Standard" id="0ba1-5331-6073-cd0b" hidden="false" type="profile" targetId="ef29-0f43-b928-0597"/>
         <infoLink name="Plasma Accelerator - High Power" id="4e7b-3ee0-fbf6-1359" hidden="false" type="profile" targetId="9acc-161e-71b6-b440"/>
         <infoLink name="Magma Launcher - Standard" id="8352-cbb1-c6cd-e3ce" hidden="false" type="profile" targetId="383e-5773-cc60-c689"/>
@@ -363,7 +363,7 @@
     </profile>
     <profile name="ZAPP!" typeId="fab4-73e7-0aea-16c7" typeName="Ability" hidden="false" id="30bd-40ce-0b21-092c">
       <characteristics>
-        <characteristic name="Description" typeId="3fef-df7c-7ca9-43cf">[Fast, Cost 0]: After this Fighter takes a combat action, as a fast ability, you may deal 1 damage with Pierce 2 to an enemy Fighter that it is in contact with.</characteristic>
+        <characteristic name="Description" typeId="3fef-df7c-7ca9-43cf">[Fast, Cost 0]: After this Fighter takes a combat action, as a fast ability, you may deal 1 damage with Pierce 2 to an enemy Fighter that it is in close quarters with.</characteristic>
       </characteristics>
     </profile>
     <profile name="Curse" typeId="fab4-73e7-0aea-16c7" typeName="Ability" hidden="false" id="2bb1-06f3-2bf7-ce57">
