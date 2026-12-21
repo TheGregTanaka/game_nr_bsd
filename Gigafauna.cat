@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="cad7-d4d0-5d87-de8b" name="Gigafauna" gameSystemId="sys-faa2-1e7e-e47d-94d8" gameSystemRevision="29" revision="4" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="cad7-d4d0-5d87-de8b" name="Gigafauna" gameSystemId="sys-faa2-1e7e-e47d-94d8" gameSystemRevision="29" revision="5" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedSelectionEntries>
     <selectionEntry type="unit" import="true" name="Giant Sabardizelt" hidden="false" id="8772-9842-a42b-36b5">
       <costs>
@@ -52,6 +52,7 @@
         <infoLink name="Mini-Bombs - 2 Energy" id="827f-5f4c-1d4d-a2fb" hidden="false" type="profile" targetId="f651-06ba-ae1d-2119"/>
         <infoLink name="Claws - Standard" id="c95e-0031-d579-8962" hidden="false" type="profile" targetId="136c-938d-33bd-d840"/>
         <infoLink name="Claws - High Power" id="d60c-5f41-e515-b4ac" hidden="false" type="profile" targetId="f230-de43-d801-5985"/>
+        <infoLink name="Fast Claim" id="a41c-7e52-3f0b-96d8" hidden="false" type="profile" targetId="18fd-0b48-64e6-0958"/>
         <infoLink name="Mini-Bombs" id="3171-43fa-0d83-b0d8" hidden="false" type="profile" targetId="4733-d5c2-3657-d949"/>
         <infoLink name="Power to Shields!" id="22fc-7693-327b-67e4" hidden="false" type="rule" targetId="764f-3162-b336-9a0e"/>
         <infoLink name="Digging In" id="b21f-6ce6-62df-6f87" hidden="false" type="rule" targetId="45e6-47d4-678f-3192"/>
@@ -246,7 +247,7 @@
     <profile name="Needle Sabardizelt" typeId="a347-e620-83ec-5474" typeName="Fighter" hidden="false" id="99a0-5ee4-2659-0f26">
       <characteristics>
         <characteristic name="Base Size" typeId="6cef-af56-9c4e-a864">50mm</characteristic>
-        <characteristic name="HP" typeId="f257-8c1b-5311-7a09">21</characteristic>
+        <characteristic name="HP" typeId="f257-8c1b-5311-7a09">20</characteristic>
         <characteristic name="EP" typeId="1a52-8b4d-5659-2724">5</characteristic>
         <characteristic name="Defense Rank" typeId="f034-bd70-8978-9bef">6+</characteristic>
         <characteristic name="Evasion" typeId="3c24-d874-15d8-df30">3</characteristic>
@@ -355,7 +356,7 @@
       <description>When you spend your last energy, roll a d10. Gain energy equal to the result (once per round).</description>
     </rule>
     <rule name="Frenzy" id="8f76-2e92-90c9-5af5" hidden="false">
-      <description>When a friendly fighter destroys an enemy fighter, you may spend an energy to remove an activation marker from that friendly fighter (they are still considered to have performed an activation during your turn).</description>
+      <description>When a friendly fighter destroys an enemy fighter, you may spend an energy to remove a Combat marker from that friendly fighter (they are still considered to have performed an activation during this turn).</description>
     </rule>
   </rules>
 </catalogue>

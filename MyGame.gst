@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<gameSystem id="sys-faa2-1e7e-e47d-94d8" name="MyGame" battleScribeVersion="2.03" revision="31" type="gameSystem" xmlns="http://www.battlescribe.net/schema/gameSystemSchema">
+<gameSystem id="sys-faa2-1e7e-e47d-94d8" name="MyGame" battleScribeVersion="2.03" revision="32" type="gameSystem" xmlns="http://www.battlescribe.net/schema/gameSystemSchema">
   <categoryEntries>
     <categoryEntry name="Infantry" id="default-category"/>
     <categoryEntry name="Non-Infantry" id="cb2a-dcde-daa4-844d" hidden="false"/>
@@ -976,7 +976,7 @@
     </profile>
     <profile name="Stealthy" typeId="fab4-73e7-0aea-16c7" typeName="Ability" hidden="false" id="84b7-c604-53f4-0598">
       <characteristics>
-        <characteristic name="Description" typeId="3fef-df7c-7ca9-43cf">[Passive]: If this Fighter has no Combat action markers, it gains +1 Evasion against Ranged attacks.</characteristic>
+        <characteristic name="Description" typeId="3fef-df7c-7ca9-43cf">[Passive]: If this Fighter has no Combat markers, it gains +1 Evasion against Ranged attacks.</characteristic>
       </characteristics>
     </profile>
     <profile name="Repair 4" typeId="fab4-73e7-0aea-16c7" typeName="Ability" hidden="false" id="cec4-741c-9a7c-645f">
@@ -986,7 +986,7 @@
     </profile>
     <profile name="Distraction Field" typeId="fab4-73e7-0aea-16c7" typeName="Ability" hidden="false" id="ca5d-3d6f-cc96-3fc5">
       <characteristics>
-        <characteristic name="Description" typeId="3fef-df7c-7ca9-43cf">[Passive]: This Fighter grants +1 Evasion to each Friendly Fighter within 6” without the Distraction Field ability.</characteristic>
+        <characteristic name="Description" typeId="3fef-df7c-7ca9-43cf">[Passive]: This Fighter grants +1 Evasion to each Friendly Fighter within 6” that does not have the Distraction Field ability.</characteristic>
       </characteristics>
     </profile>
     <profile name="Energetic" typeId="fab4-73e7-0aea-16c7" typeName="Ability" hidden="false" id="e309-c5ee-965a-6d04">
@@ -1314,7 +1314,7 @@ Embarked Fighters: While embarked, a Fighter is not on the battlefield. It canno
       <description>You may not have more than 3 of this profile in your roster.</description>
     </rule>
     <rule name="Stealthy" id="c984-487a-4bf1-8c4e" hidden="false">
-      <description>[Passive]: If this Fighter has no Combat action markers, it gains +1 Evasion against Ranged attacks.</description>
+      <description>[Passive]: If this Fighter has no Combat markers, it gains +1 Evasion against Ranged attacks.</description>
     </rule>
     <rule name="Power to Shields!" id="764f-3162-b336-9a0e" hidden="false">
       <description>Before rolling any saves, the defending player may spend up to 2 energy. For each energy spent, two additional d10 are added to the save roll (this may not add more dice than the initial roll). After rolling all dice, the defending player removes that same number of results (successes or failures), before applying damage.
