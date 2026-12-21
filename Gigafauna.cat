@@ -66,7 +66,7 @@
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Needle Sabardizelt" hidden="false" id="b68f-6535-ef9d-b264">
       <costs>
-        <cost name="Cost" typeId="43fa-d16d-76dd-49fc" value="14"/>
+        <cost name="Cost" typeId="43fa-d16d-76dd-49fc" value="13"/>
         <cost name="Energy" typeId="cd96-6462-1dd8-6a53" value="5"/>
       </costs>
       <categoryLinks>
