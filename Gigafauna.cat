@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <catalogue library="false" id="cad7-d4d0-5d87-de8b" name="Gigafauna" gameSystemId="sys-faa2-1e7e-e47d-94d8" gameSystemRevision="29" revision="5" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedSelectionEntries>
-    <selectionEntry type="unit" import="true" name="Giant Sabardizelt" hidden="false" id="8772-9842-a42b-36b5">
+    <selectionEntry type="unit" import="true" name="Sabardizelt" hidden="false" id="8772-9842-a42b-36b5">
       <costs>
         <cost name="Cost" typeId="43fa-d16d-76dd-49fc" value="19"/>
         <cost name="Energy" typeId="cd96-6462-1dd8-6a53" value="8"/>
@@ -11,7 +11,7 @@
         <categoryLink targetId="f309-e3c4-1038-297c" id="a1df-f788-1bd6-90eb" primary="false" name="Fighter"/>
       </categoryLinks>
       <infoLinks>
-        <infoLink name="Giant Sabardizelt" id="b26a-7d2a-b28e-7c28" hidden="false" type="profile" targetId="9ce1-24ea-883b-348e"/>
+        <infoLink name="Sabardizelt" id="b26a-7d2a-b28e-7c28" hidden="false" type="profile" targetId="9ce1-24ea-883b-348e"/>
         <infoLink name="Breath Weapon (Energy) - Standard" id="2f78-46fa-5882-9d8d" hidden="false" type="profile" targetId="21d5-e71a-4abe-fa9c"/>
         <infoLink name="Breath Weapon (Energy) - High Power" id="7a37-fee8-8177-847b" hidden="false" type="profile" targetId="c989-07c5-4503-d6f7"/>
         <infoLink name="Breath Weapon (Energy) - Standard" id="b6aa-b3d7-2570-638e" hidden="false" type="profile" targetId="4739-d956-116e-962f"/>
@@ -31,7 +31,7 @@
         <constraint type="max" value="2" field="selections" scope="roster" shared="true" id="9785-d3dc-2c5c-58ff" includeChildSelections="true"/>
       </constraints>
     </selectionEntry>
-    <selectionEntry type="unit" import="true" name="Sabardizelt" hidden="false" id="b3f1-4cc8-8d15-92ea">
+    <selectionEntry type="unit" import="true" name="Pygmy Sabardizelt" hidden="false" id="b3f1-4cc8-8d15-92ea">
       <costs>
         <cost name="Cost" typeId="43fa-d16d-76dd-49fc" value="13"/>
         <cost name="Energy" typeId="cd96-6462-1dd8-6a53" value="5"/>
@@ -41,7 +41,7 @@
         <categoryLink targetId="f309-e3c4-1038-297c" id="e3a0-05f4-5249-c21b" primary="false" name="Fighter"/>
       </categoryLinks>
       <infoLinks>
-        <infoLink name="Sabardizelt" id="9cfc-995e-afa2-336d" hidden="false" type="profile" targetId="2b9a-15fe-efa2-8676"/>
+        <infoLink name="Pygmy Sabardizelt" id="9cfc-995e-afa2-336d" hidden="false" type="profile" targetId="2b9a-15fe-efa2-8676"/>
         <infoLink name="Breath Weapon (Scream) - Standard" id="4e3f-28f5-8206-da35" hidden="false" type="profile" targetId="3d7a-0a68-eca5-4e7d"/>
         <infoLink name="Breath Weapon (Scream) - High Power" id="c3b4-37ef-9605-427b" hidden="false" type="profile" targetId="9cb6-8c82-aa62-5a49"/>
         <infoLink name="Breath Weapon (Scream) - Standard" id="017e-2b75-cfcb-0218" hidden="false" type="profile" targetId="d1cd-f595-df18-2495"/>
@@ -222,7 +222,7 @@
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedProfiles>
-    <profile name="Giant Sabardizelt" typeId="a347-e620-83ec-5474" typeName="Fighter" hidden="false" id="9ce1-24ea-883b-348e">
+    <profile name="Sabardizelt" typeId="a347-e620-83ec-5474" typeName="Fighter" hidden="false" id="9ce1-24ea-883b-348e">
       <characteristics>
         <characteristic name="Base Size" typeId="6cef-af56-9c4e-a864">100mm</characteristic>
         <characteristic name="HP" typeId="f257-8c1b-5311-7a09">30</characteristic>
@@ -233,7 +233,7 @@
         <characteristic name="Move" typeId="04b4-5fa7-c5cf-b5e2">3 (3”-9”)</characteristic>
       </characteristics>
     </profile>
-    <profile name="Sabardizelt" typeId="a347-e620-83ec-5474" typeName="Fighter" hidden="false" id="2b9a-15fe-efa2-8676">
+    <profile name="Pygmy Sabardizelt" typeId="a347-e620-83ec-5474" typeName="Fighter" hidden="false" id="2b9a-15fe-efa2-8676">
       <characteristics>
         <characteristic name="Base Size" typeId="6cef-af56-9c4e-a864">60mm</characteristic>
         <characteristic name="HP" typeId="f257-8c1b-5311-7a09">21</characteristic>
@@ -257,7 +257,7 @@
     </profile>
     <profile name="Two-Headed Bog Dragon" typeId="a347-e620-83ec-5474" typeName="Fighter" hidden="false" id="3e44-41f9-5480-e378">
       <characteristics>
-        <characteristic name="Base Size" typeId="6cef-af56-9c4e-a864">90mmx52mm</characteristic>
+        <characteristic name="Base Size" typeId="6cef-af56-9c4e-a864">120mmx92mm</characteristic>
         <characteristic name="HP" typeId="f257-8c1b-5311-7a09">21</characteristic>
         <characteristic name="EP" typeId="1a52-8b4d-5659-2724">5</characteristic>
         <characteristic name="Defense Rank" typeId="f034-bd70-8978-9bef">5+</characteristic>
@@ -271,7 +271,7 @@
         <characteristic name="Base Size" typeId="6cef-af56-9c4e-a864">60mm</characteristic>
         <characteristic name="HP" typeId="f257-8c1b-5311-7a09">22</characteristic>
         <characteristic name="EP" typeId="1a52-8b4d-5659-2724">8</characteristic>
-        <characteristic name="Defense Rank" typeId="f034-bd70-8978-9bef">7+</characteristic>
+        <characteristic name="Defense Rank" typeId="f034-bd70-8978-9bef">8+</characteristic>
         <characteristic name="Evasion" typeId="3c24-d874-15d8-df30">3</characteristic>
         <characteristic name="Speed" typeId="f61c-2154-0e40-daf2">4”</characteristic>
         <characteristic name="Move" typeId="04b4-5fa7-c5cf-b5e2">2 (4”-8”)</characteristic>
@@ -307,7 +307,7 @@
         <categoryLink targetId="f309-e3c4-1038-297c" id="2b02-4a46-af63-308b" primary="false" name="Fighter"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Giant Sabardizelt" hidden="false" id="e031-d2c8-7d6b-078d" targetId="8772-9842-a42b-36b5" type="selectionEntry">
+    <entryLink import="true" name="Sabardizelt" hidden="false" id="e031-d2c8-7d6b-078d" targetId="8772-9842-a42b-36b5" type="selectionEntry">
       <categoryLinks>
         <categoryLink targetId="cb2a-dcde-daa4-844d" id="9a44-db7d-2884-b7af" primary="true" name="Non-Infantry"/>
         <categoryLink targetId="f309-e3c4-1038-297c" id="e13c-1dce-37b9-30b0" primary="false" name="Fighter"/>
@@ -319,7 +319,7 @@
         <categoryLink targetId="f309-e3c4-1038-297c" id="f620-7d39-26fa-0e82" primary="false" name="Fighter"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Sabardizelt" hidden="false" id="45a4-7fe5-ee0a-06e9" targetId="b3f1-4cc8-8d15-92ea" type="selectionEntry">
+    <entryLink import="true" name="Pygmy Sabardizelt" hidden="false" id="45a4-7fe5-ee0a-06e9" targetId="b3f1-4cc8-8d15-92ea" type="selectionEntry">
       <categoryLinks>
         <categoryLink targetId="cb2a-dcde-daa4-844d" id="bc7b-9c80-84b9-3afd" primary="true" name="Non-Infantry"/>
         <categoryLink targetId="f309-e3c4-1038-297c" id="7868-ea0e-16bf-2c74" primary="false" name="Fighter"/>
@@ -353,7 +353,7 @@
 - All of your Fighters gain Repair 2.</description>
     </rule>
     <rule name="Innate Vigor" id="b2a7-f770-79b5-b331" hidden="false">
-      <description>When you spend your last energy, roll a d10. Gain energy equal to the result (once per round).</description>
+      <description>Once during the activation phase, roll a d10. Gain energy equal to the result.</description>
     </rule>
     <rule name="Frenzy" id="8f76-2e92-90c9-5af5" hidden="false">
       <description>When a friendly fighter destroys an enemy fighter, you may spend an energy to remove a Combat marker from that friendly fighter (they are still considered to have performed an activation during this turn).</description>
